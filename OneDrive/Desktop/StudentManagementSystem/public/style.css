@@ -1,0 +1,77 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    padding:20px;
+}
+
+h1{
+    text-align: center;
+
+}
+.container{
+    width: 80%;
+    margin: auto;
+    background:white;
+    padding:20px;
+    border-radius: 5px;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius:10px;
+}
+
+button{
+    
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius:12px;
+}
+
+button:hover{
+    opacity:0.8;
+}
+
+
+#addBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+#searchBtn {
+    background-color: #007bff;
+    color: white;
+}
+
+table{
+    background-color: rgb(221, 237, 152);
+    width:100%;
+    border-collapse:collapse;
+    border-radius:45px;
+}
+
+th, td{
+    
+    border: 1px solid rgb(255, 253, 253);
+    padding: 10px;
+    text-align: center;
+}
+
+h2{
+    margin-top: 30px;
+}
+
+tr:nth-child(even) {
+    background-color: #c3dffb;
+}
+
+#message {
+    margin-top: 10px;
+    font-weight: bold;
+    color: green;
+}
+
